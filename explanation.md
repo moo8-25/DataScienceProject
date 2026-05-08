@@ -41,16 +41,3 @@ System Process:
 1. Search relevant products
 2. Retrieve matching products
 3. Display recommendations
-
----
-
-## Final Result
-
-The final system combines:
-
-- Data Science
-- Machine Learning
-- Deep Learning
-- NLP
-- AI Search
-- Chatbot Interface
